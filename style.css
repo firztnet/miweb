@@ -457,7 +457,7 @@ h2 {
 .logo {
   display: flex;
   align-items: center;
-  gap: .4rem;
+  gap: .6rem;
   font-size: 1.25rem;
   font-weight: 800;
   letter-spacing: -.02em;
@@ -467,9 +467,14 @@ h2 {
 .logo:hover { opacity: .8; }
 .logo em { color: var(--accent); font-style: normal; }
 .logo-icon {
-  font-size: 1.1rem;
-  filter: drop-shadow(0 0 6px var(--accent));
+  width: 38px;
+  height: 38px;
+  flex: none;
+  border-radius: 11px;
+  filter: drop-shadow(0 0 8px rgba(243, 201, 105, .45));
+  transition: transform .35s cubic-bezier(.34, 1.56, .64, 1);
 }
+.logo:hover .logo-icon { transform: scale(1.08) rotate(-4deg); }
 
 /* Nav links */
 .nav-links {

@@ -126,7 +126,7 @@
         `💶 Presupuesto estimado vuestro: ${minP}€ – ${maxP}€\n\n` +
         `¿Cuándo podéis atenderme?`
       );
-      calcWpBtn.onclick = () => window.open(`https://wa.me/34913252525?text=${waMsg}`, '_blank', 'noopener');
+      calcWpBtn.onclick = () => window.open(`https://wa.me/34601641704?text=${waMsg}`, '_blank', 'noopener');
     }
   };
 

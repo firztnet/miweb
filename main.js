@@ -126,7 +126,13 @@
         `💶 Presupuesto estimado vuestro: ${minP}€ – ${maxP}€\n\n` +
         `¿Cuándo podéis atenderme?`
       );
-      calcWpBtn.onclick = () => window.open(`https://wa.me/34601641704?text=${waMsg}`, '_blank', 'noopener');
+      // Sin teléfono en la web: el presupuesto se copia en el formulario de contacto
+      calcWpBtn.onclick = () => {
+        const mensaje = document.getElementById('mensaje');
+        if (mensaje) mensaje.value = decodeURIComponent(waMsg);
+        document.getElementById('contacto')?.scrollIntoView({ behavior: 'smooth' });
+        setTimeout(() => document.getElementById('nombre')?.focus({ preventScroll: true }), 600);
+      };
     }
   };
 
